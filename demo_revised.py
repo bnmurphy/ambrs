@@ -28,7 +28,7 @@ logging.basicConfig(level=logging.INFO)
 # Run configuration
 # -----------------------------------------------------------
 ensemble_name = "1h_5k"
-root_dir = os.path.join("/Users/fier887/Downloads/ambrs_runs", ensemble_name)
+root_dir = os.path.join("/home/bmurphy/AMBRS/local_tests", ensemble_name)
 
 partmc_dir = os.path.join(root_dir, "partmc_runs")
 mam4_dir = os.path.join(root_dir, "mam4_runs")
